@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HCI EB1 - 202620</title>
+  <link rel="stylesheet" href="./css/styles.css">
+  <script src="./js/app.js" defer></script>
+</head>
+<body>
+  <header class="app-header">
+    <h1 class="app-title">Título del proyecto</h1>
+    <nav class="tabs" role="tablist" aria-label="Navegación principal">
+      <button class="tab-btn active" role="tab" id="tab-seg1" data-target="segmento-1" aria-selected="true" aria-controls="segmento-1">Segmento 1</button>
+      <button class="tab-btn" role="tab" id="tab-seg2" data-target="segmento-2" aria-selected="false" aria-controls="segmento-2">Segmento 2</button>
+      <button class="tab-btn" role="tab" id="tab-seg3" data-target="segmento-3" aria-selected="false" aria-controls="segmento-3">Segmento 3</button>
+    </nav>
+  </header>
+
+  <main class="app-main">
+    <section id="segmento-1" class="view active" role="tabpanel" aria-labelledby="tab-seg1">
+      <h2>Segmento 1</h2>
+      <p>Contenido del segmento 1.</p>
+    </section>
+
+    <section id="segmento-2" class="view" role="tabpanel" aria-labelledby="tab-seg2" hidden>
+      <h2>Segmento 2</h2>
+      <p>Contenido del segmento 2.</p>
+    </section>
+
+    <section id="segmento-3" class="view" role="tabpanel" aria-labelledby="tab-seg3" hidden>
+      <h2>Segmento 3</h2>
+      <p>Contenido del segmento 3.</p>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <small>HCI for UX Design · EB1 · 202620</small>
+  </footer>
+</body>
+</html>

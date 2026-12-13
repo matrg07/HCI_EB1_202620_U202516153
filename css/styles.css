@@ -1,0 +1,79 @@
+/* ==========================================================
+   Variables base — regla 60-30-10
+   Reemplaza estos valores en el examen según tu diseño en papel
+   ========================================================== */
+:root {
+  --color-60: #f5f5f5;   /* dominante: fondos */
+  --color-30: #2f3e55;   /* secundario: header, tarjetas, bloques */
+  --color-10: #e8743b;   /* acento: botones, CTA, estados activos */
+
+  --color-texto: #1a1a1a;
+  --color-texto-inverso: #ffffff;
+
+  --fuente-base: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --espacio: 1rem;
+  --radio: 8px;
+}
+
+/* ---------- Reset básico ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--fuente-base);
+  color: var(--color-texto);
+  background: var(--color-60);
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------- Header y navegación ---------- */
+.app-header {
+  background: var(--color-30);
+  color: var(--color-texto-inverso);
+  padding: var(--espacio);
+}
+
+.app-title { margin: 0 0 var(--espacio); font-size: 1.5rem; }
+
+.tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+
+.tab-btn {
+  font: inherit;
+  cursor: pointer;
+  padding: 0.6rem 1.2rem;
+  border: 2px solid transparent;
+  border-radius: var(--radio);
+  background: transparent;
+  color: var(--color-texto-inverso);
+}
+
+.tab-btn:hover { border-color: var(--color-10); }
+
+.tab-btn.active {
+  background: var(--color-10);
+  color: var(--color-texto-inverso);
+}
+
+.tab-btn:focus-visible { outline: 3px solid var(--color-texto-inverso); outline-offset: 2px; }
+
+/* ---------- Vistas ---------- */
+.app-main { flex: 1; padding: var(--espacio); }
+
+.view { display: none; }
+.view.active { display: block; }
+
+/* ---------- Footer ---------- */
+.app-footer {
+  background: var(--color-30);
+  color: var(--color-texto-inverso);
+  text-align: center;
+  padding: 0.75rem;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+  .tab-btn { flex: 1 1 100%; }
+}
